@@ -2,9 +2,8 @@
 -- INTERCEPTA + MODIFICA EL SHOOT (CON TOGGLE)
 -- Aim Silent
 -- =========================
-if getgenv().OnlyVisible == nil then
-    getgenv().OnlyVisible = true
-end
+
+getgenv().OnlyVisible = false
 
 -- TOGGLE
 getgenv().ShootModEnabled = not getgenv().ShootModEnabled
